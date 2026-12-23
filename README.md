@@ -41,3 +41,7 @@ The server reads data from the account you authorize. It cannot record audio, ed
 If your agent cannot find a meeting, confirm that you connected the same account you used to record it. Try the date and a short search term. For access issues, check your plan and reconnect through your agent's settings.
 
 [Privacy policy](https://www.thine.com/privacy-policy) · [Support](mailto:support@thine.com)
+
+## License
+
+The skills, commands, configuration and documentation in this repository are available under the [MIT License](LICENSE). Thine retains all rights to its name, logo and brand assets, including `assets/thine.png`. This license excludes Thine’s backend and user data.
