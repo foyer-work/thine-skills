@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.foyer-work/thine",
+  "title": "Thine",
+  "description": "Search your conversations, find exact quotes and review decisions and follow-ups in Thine.",
+  "version": "0.1.1",
+  "websiteUrl": "https://www.thine.com/mcp",
+  "repository": {
+    "url": "https://github.com/foyer-work/thine-skills",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.thine.com/brand-kit/thine-app-icon.png",
+      "sizes": [
+        "256x256"
+      ],
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.thine.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Thine for AI agents
+
+Turn a conversation into a product brief, find the exact words behind a decision, or review what you promised this week. These skills read your [Thine](https://www.thine.com/) notes and transcripts through the official Thine MCP server.
+
+## Get started
+
+1. Record a conversation in Thine. Connect an account with MCP access, included in [Thine Intelligence](https://www.thine.com/mcp).
+2. Add `https://mcp.thine.com/mcp` as a remote Streamable HTTP server named `thine` in your agent. Sign in to Thine and approve read access. [See setup for your agent](https://www.thine.com/mcp).
+3. From your project, install all four skills or pick one.
+
+```sh
+npx skills add foyer-work/thine-skills
+```
+
+```sh
+npx skills add foyer-work/thine-skills --skill thine-meeting-follow-ups
+```
+
+The installer adds instructions. You connect your own Thine account separately. If your agent already discovers Thine's built-in skills, you can use those directly.
+
+## Try it
+
+| Skill | Example |
+| --- | --- |
+| [Meeting follow-ups](skills/thine-meeting-follow-ups/SKILL.md) | What did I promise at yesterday's planning meeting? Include the owner and deadline for each item. |
+| [Find a quote](skills/thine-find-what-was-said/SKILL.md) | Find the exact words the customer used about the trial. When did they say it? |
+| [Weekly review](skills/thine-weekly-review/SKILL.md) | Which decisions changed this week, and what is still open? |
+| [Use my context](skills/thine-use-my-context/SKILL.md) | Prepare me for tomorrow's review using my last two conversations with the team. |
+
+## Cursor
+
+This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, merge the `thine` entry from [mcp.json](mcp.json) into your Cursor MCP settings, then run the installer above with `--agent cursor`. For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
+
+- `/thine-spec` drafts requirements and separates decisions from suggestions.
+- `/thine-check` reviews an implementation against what people agreed.
+
+## Privacy and troubleshooting
+
+The server reads data from the account you authorize. It cannot record audio, edit notes or send messages. Your agent may receive other people's words. Connect only to agents you trust, and review excerpts before sharing them. Never put tokens, transcripts or private meeting notes in this repository or an issue.
+
+If your agent cannot find a meeting, confirm that you connected the same account you used to record it. Try the date and a short search term. For access issues, check your plan and reconnect through your agent's settings.
+
+[Privacy policy](https://www.thine.com/privacy-policy) · [Support](mailto:support@thine.com)

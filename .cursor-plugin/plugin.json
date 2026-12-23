@@ -1,0 +1,25 @@
+{
+  "name": "thine",
+  "displayName": "Thine",
+  "version": "0.1.1",
+  "description": "Find decisions in Thine conversations, check product requirements against what people said and turn meeting notes into follow-ups.",
+  "author": {
+    "name": "Foyer Tech, Inc.",
+    "email": "support@thine.com"
+  },
+  "homepage": "https://www.thine.com/mcp",
+  "repository": "https://github.com/foyer-work/thine-skills",
+  "logo": "assets/thine.png",
+  "category": "productivity",
+  "keywords": [
+    "thine",
+    "meetings",
+    "transcripts",
+    "customer interviews",
+    "memory",
+    "follow-ups"
+  ],
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.json"
+}
