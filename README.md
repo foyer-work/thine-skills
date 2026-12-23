@@ -27,6 +27,22 @@ The installer adds instructions. You connect your own Thine account separately. 
 | [Weekly review](skills/thine-weekly-review/SKILL.md) | Which decisions changed this week, and what is still open? |
 | [Use my context](skills/thine-use-my-context/SKILL.md) | Prepare me for tomorrow's review using my last two conversations with the team. |
 
+## Kiro
+
+[Add Thine to Kiro](https://kiro.dev/launch/mcp/add?name=thine&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.thine.com%2Fmcp%22%7D)
+
+Review the server URL, accept the installation, then sign in to Thine and approve read access. If the link does not open Kiro, add the server from [mcp.json](mcp.json) in Kiro's MCP settings.
+
+## Cline
+
+In Cline, open MCP Servers and add a remote Streamable HTTP server named `thine` at `https://mcp.thine.com/mcp`. With the Cline CLI, run the following command and confirm the server details.
+
+```sh
+cline mcp install thine --transport http https://mcp.thine.com/mcp
+```
+
+Sign in with your Thine account when prompted. The server runs on Thine's infrastructure. You don't need a local server or API key. Try asking Cline to find an agreed requirement in a recent customer conversation and quote the source before changing code.
+
 ## Cursor
 
 This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, merge the `thine` entry from [mcp.json](mcp.json) into your Cursor MCP settings, then run the installer above with `--agent cursor`. For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
@@ -44,4 +60,4 @@ If your agent cannot find a meeting, confirm that you connected the same account
 
 ## License
 
-The skills, commands, configuration and documentation in this repository are available under the [MIT License](LICENSE). Thine retains all rights to its name, logo and brand assets, including `assets/thine.png`. This license excludes Thine’s backend and user data.
+The skills, commands, configuration and documentation in this repository are available under the [MIT License](LICENSE). Thine retains all rights to its name, logo and brand assets, including all logos in `assets/`. This license excludes Thine’s backend and user data.
