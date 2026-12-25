@@ -1,13 +1,17 @@
 # Connect Linear to Thine
 
-Use Ask Thine to find issues related to a customer call or turn a decision into a draft for your team. You need a Thine account with access to integrations and a Linear account with the appropriate workspace permissions.
+Use Ask Thine to find issues related to a customer call or turn a decision into a draft for your team. You need a Thine account and a Linear account with access to the workspace you want to use. You can connect Linear on any Thine plan. Free accounts get 5 chats a week.
 
 ## Set up on Mac
 
 1. Install [Thine for Mac](https://www.thine.com/desktop), sign in and open **Settings**.
 2. Open **Integrations**, select **Add integration**, then search for **Linear**.
-3. Select **Connect**. In the browser, check the Linear workspace and the requested permissions. Thine uses Composio to manage the connection. If your workspace restricts integrations, ask a workspace admin for approval.
+3. Select **Connect**. In the browser, check the Linear workspace and the requested permissions. Linear shows the name Composio, the service Thine uses to manage the connection. If your workspace requires approval for third-party applications, request it from an admin or owner.
 4. Return to Thine, open **Ask Thine** and try “List my open Linear issues by priority.” Check that you see the expected workspace and issues before making changes.
+
+## Set up on iPhone
+
+Open **More**, then **Integrations**, and choose **Linear**. Authorize your workspace and return to Thine.
 
 ## Turn a conversation into an issue
 
