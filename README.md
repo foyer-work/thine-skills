@@ -31,7 +31,17 @@ The installer adds instructions. You connect your own Thine account separately. 
 
 [Add Thine to Kiro](https://kiro.dev/launch/mcp/add?name=thine&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.thine.com%2Fmcp%22%7D)
 
-Review the server URL, accept the installation, then sign in to Thine and approve read access. If the link does not open Kiro, add the server from [mcp.json](mcp.json) in Kiro's MCP settings.
+Review the server URL, accept the installation, then sign in to Thine and approve read access. If the link does not open Kiro, add this to Kiro's MCP settings.
+
+```json
+{
+  "mcpServers": {
+    "thine": {
+      "url": "https://mcp.thine.com/mcp"
+    }
+  }
+}
+```
 
 ## Cline
 
@@ -43,9 +53,18 @@ cline mcp install thine --transport http https://mcp.thine.com/mcp
 
 Sign in with your Thine account when prompted. The server runs on Thine's infrastructure. You don't need a local server or API key. Try asking Cline to find an agreed requirement in a recent customer conversation and quote the source before changing code.
 
+## Hermes Agent
+
+With Hermes 1.0 or later, install the four skills and the server together, then sign in to Thine and approve read access.
+
+```sh
+hermes plugins install foyer-work/thine-skills --enable
+hermes mcp login thine
+```
+
 ## Cursor
 
-This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, merge the `thine` entry from [mcp.json](mcp.json) into your Cursor MCP settings, then run the installer above with `--agent cursor`. For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
+This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, add the `thine` entry shown under [Kiro](#kiro) to your Cursor MCP settings, then run the installer above with `--agent cursor`. For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
 
 - `/thine-spec` drafts requirements and separates decisions from suggestions.
 - `/thine-check` reviews an implementation against what people agreed.
