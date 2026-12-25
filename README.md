@@ -53,6 +53,15 @@ cline mcp install thine --transport http https://mcp.thine.com/mcp
 
 Sign in with your Thine account when prompted. The server runs on Thine's infrastructure. You don't need a local server or API key. Try asking Cline to find an agreed requirement in a recent customer conversation and quote the source before changing code.
 
+## Hermes Agent
+
+With Hermes 1.0 or later, install the four skills and the server together, then sign in to Thine and approve read access.
+
+```sh
+hermes plugins install foyer-work/thine-skills --enable
+hermes mcp login thine
+```
+
 ## Cursor
 
 This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, merge the `thine` entry from [mcp.json](mcp.json) into your Cursor MCP settings, then run the installer above with `--agent cursor`. For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
