@@ -21,12 +21,7 @@ The installer adds instructions. You connect your own Thine account separately. 
 
 ## Claude Code
 
-This repository is also a Claude plugin with the four skills, two commands and the Thine server. To try it from a local copy:
-
-```sh
-git clone https://github.com/foyer-work/thine-skills
-claude --plugin-dir ./thine-skills
-```
+This repository is also a Claude plugin with the four skills, two commands and the Thine server. To try it from a local copy, follow [Claude's steps for testing a plugin locally](https://code.claude.com/docs/en/plugins#test-your-plugins-locally).
 
 Run `/mcp`, choose Thine, then sign in and approve read access. The plugin runs no code on your computer. It connects only to `https://mcp.thine.com/mcp`.
 
