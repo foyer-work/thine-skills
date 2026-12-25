@@ -27,6 +27,17 @@ The installer adds instructions. You connect your own Thine account separately. 
 | [Weekly review](skills/thine-weekly-review/SKILL.md) | Which decisions changed this week, and what is still open? |
 | [Use my context](skills/thine-use-my-context/SKILL.md) | Prepare me for tomorrow's review using my last two conversations with the team. |
 
+## Claude Code
+
+This repository is also a Claude plugin with the four skills, two commands and the Thine server. To try it from a local copy:
+
+```sh
+git clone https://github.com/foyer-work/thine-skills
+claude --plugin-dir ./thine-skills
+```
+
+Run `/mcp`, choose Thine, then sign in and approve read access. The plugin runs no code on your computer. It connects only to `https://mcp.thine.com/mcp`.
+
 ## Kiro
 
 [Add Thine to Kiro](https://kiro.dev/launch/mcp/add?name=thine&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.thine.com%2Fmcp%22%7D)
