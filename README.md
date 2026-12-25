@@ -6,15 +6,7 @@ Turn a conversation into a product brief, find the exact words behind a decision
 
 1. Record a conversation in Thine. Connect an account with MCP access, included in [Thine Intelligence](https://www.thine.com/mcp).
 2. Add `https://mcp.thine.com/mcp` as a remote Streamable HTTP server named `thine` in your agent. Sign in to Thine and approve read access. [See setup for your agent](https://www.thine.com/mcp).
-3. From your project, install all four skills or pick one.
-
-```sh
-npx skills add foyer-work/thine-skills
-```
-
-```sh
-npx skills add foyer-work/thine-skills --skill thine-meeting-follow-ups
-```
+3. Install all four skills or pick one, following the steps on [skills.sh](https://skills.sh/foyer-work/thine-skills).
 
 The installer adds instructions. You connect your own Thine account separately. If your agent already discovers Thine's built-in skills, you can use those directly.
 
@@ -29,12 +21,7 @@ The installer adds instructions. You connect your own Thine account separately. 
 
 ## Claude Code
 
-This repository is also a Claude plugin with the four skills, two commands and the Thine server. To try it from a local copy:
-
-```sh
-git clone https://github.com/foyer-work/thine-skills
-claude --plugin-dir ./thine-skills
-```
+This repository is also a Claude plugin with the four skills, two commands and the Thine server. To try it from a local copy, follow [Claude's steps for testing a plugin locally](https://code.claude.com/docs/en/plugins/create#develop-without-a-marketplace).
 
 Run `/mcp`, choose Thine, then sign in and approve read access. The plugin runs no code on your computer. It connects only to `https://mcp.thine.com/mcp`.
 
@@ -75,7 +62,7 @@ hermes mcp login thine
 
 ## Cursor
 
-This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, add the `thine` entry shown under [Kiro](#kiro) to your Cursor MCP settings, then run the installer above with `--agent cursor`. For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
+This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, add the `thine` entry shown under [Kiro](#kiro) to your Cursor MCP settings, then install the skills for Cursor from [skills.sh](https://skills.sh/foyer-work/thine-skills). For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
 
 - `/thine-spec` drafts requirements and separates decisions from suggestions.
 - `/thine-check` reviews an implementation against what people agreed.
