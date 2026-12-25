@@ -31,7 +31,17 @@ The installer adds instructions. You connect your own Thine account separately. 
 
 [Add Thine to Kiro](https://kiro.dev/launch/mcp/add?name=thine&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.thine.com%2Fmcp%22%7D)
 
-Review the server URL, accept the installation, then sign in to Thine and approve read access. If the link does not open Kiro, add the server from [mcp.json](mcp.json) in Kiro's MCP settings.
+Review the server URL, accept the installation, then sign in to Thine and approve read access. If the link does not open Kiro, add this to Kiro's MCP settings.
+
+```json
+{
+  "mcpServers": {
+    "thine": {
+      "url": "https://mcp.thine.com/mcp"
+    }
+  }
+}
+```
 
 ## Cline
 
