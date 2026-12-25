@@ -64,7 +64,7 @@ hermes mcp login thine
 
 ## Cursor
 
-This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, merge the `thine` entry from [mcp.json](mcp.json) into your Cursor MCP settings, then run the installer above with `--agent cursor`. For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
+This repository is a single Cursor plugin. It includes the remote server configuration, four skills and two commands. For manual setup, add the `thine` entry shown under [Kiro](#kiro) to your Cursor MCP settings, then run the installer above with `--agent cursor`. For manual command installation, copy the two Markdown files from [commands](commands) to your project's `.cursor/commands/` folder.
 
 - `/thine-spec` drafts requirements and separates decisions from suggestions.
 - `/thine-check` reviews an implementation against what people agreed.
