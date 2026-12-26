@@ -1,14 +1,16 @@
 {
   "name": "thine",
   "displayName": "Thine",
-  "version": "0.1.1",
-  "description": "Find decisions in Thine conversations, check product requirements against what people said and turn meeting notes into follow-ups.",
+  "version": "0.1.2",
+  "description": "Find decisions in Thine conversations, check product requirements against what people said and turn meeting notes into follow-ups. This plugin only reads notes you already have. Thine doesn't alert other people when it records on Mac or iPhone, so tell everyone before you record and get any consent the law requires.",
   "author": {
     "name": "Foyer Tech, Inc.",
     "email": "support@thine.com"
   },
   "homepage": "https://www.thine.com/mcp",
+  "documentationUrl": "https://www.thine.com/mcp",
   "privacyPolicyUrl": "https://www.thine.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.thine.com/terms-and-conditions",
   "repository": "https://github.com/foyer-work/thine-skills",
   "license": "MIT",
   "keywords": [
