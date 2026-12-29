@@ -2,7 +2,7 @@
   "name": "thine",
   "displayName": "Thine",
   "version": "0.1.4",
-  "description": "Record in-person conversations in Thine on iPhone or Mac. Ask Claude to find a decision and quote the transcript. This read-only connection requires an eligible Thine plan. Thine doesn't alert others when recording. Tell everyone first and get any required consent.",
+  "description": "Record in-person conversations in Thine on iPhone or Mac. Ask Claude to find a decision and quote the transcript. This read-only connection requires an eligible Thine plan.",
   "author": {
     "name": "Foyer Tech, Inc.",
     "email": "support@thine.com"
