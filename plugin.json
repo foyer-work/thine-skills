@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "thine",
-  "version": "0.1.1",
-  "description": "Find decisions in Thine conversations, check product requirements against what people said and turn meeting notes into follow-ups.",
+  "version": "0.1.2",
+  "description": "Record in-person conversations in Thine on iPhone or Mac. Ask your assistant to find a decision and quote the transcript. This read-only connection requires an eligible Thine plan.",
   "author": {
     "name": "Foyer Tech, Inc.",
     "email": "support@thine.com"
