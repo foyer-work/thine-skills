@@ -4,8 +4,8 @@ Turn a conversation into a product brief, find the exact words behind a decision
 
 ## Get started
 
-1. Record a conversation in Thine. Connect an account with MCP access, included in [Thine Intelligence](https://www.thine.com/mcp).
-2. Add `https://mcp.thine.com/mcp` as a remote Streamable HTTP server named `thine` in your agent. Sign in to Thine and approve read access. [See setup for your agent](https://www.thine.com/mcp).
+1. Record an in-person conversation in Thine on your iPhone. Use the same Thine account to connect. MCP access comes with [Thine Intelligence](https://www.thine.com/mcp).
+2. On the web, [add Thine to Claude](https://claude.ai/plugins/id/plugin_01HSb3JR8VT2B6KEayomqFJA) or [connect Thine in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0ead85a15481919122778e6bbbdff7). For a custom connection, add `https://mcp.thine.com/mcp` as a remote Streamable HTTP server named `thine` in your agent. Sign in to Thine and approve read access. [See setup for your agent](https://www.thine.com/mcp).
 3. Install all four skills or pick one, following the steps on [skills.sh](https://skills.sh/foyer-work/thine-skills).
 
 The installer adds instructions. You connect your own Thine account separately. If your agent already discovers Thine's built-in skills, you can use those directly.

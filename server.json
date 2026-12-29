@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.foyer-work/thine",
   "title": "Thine",
-  "description": "AI note taker for meetings and in-person conversations. Search notes, transcripts and follow-ups.",
-  "version": "0.1.2",
+  "description": "Search in-person conversations recorded on iPhone with Thine. Find decisions and transcript quotes.",
+  "version": "0.1.3",
   "websiteUrl": "https://www.thine.com/mcp",
   "repository": {
     "url": "https://github.com/foyer-work/thine-skills",
@@ -14,6 +14,20 @@
       "src": "https://www.thine.com/brand-kit/thine-app-icon.png",
       "sizes": [
         "256x256"
+      ],
+      "mimeType": "image/png"
+    },
+    {
+      "src": "https://www.thine.com/brand-kit/icon-48x48.png",
+      "sizes": [
+        "48x48"
+      ],
+      "mimeType": "image/png"
+    },
+    {
+      "src": "https://www.thine.com/brand-kit/icon-96x96.png",
+      "sizes": [
+        "96x96"
       ],
       "mimeType": "image/png"
     }
