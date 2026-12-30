@@ -4,7 +4,7 @@ Turn a conversation into a product brief, find the exact words behind a decision
 
 ## Get started
 
-1. Record an in-person conversation in Thine on your iPhone. Use the same Thine account to connect. MCP access comes with [Thine Intelligence](https://www.thine.com/mcp).
+1. Record an in-person conversation in Thine on your iPhone. Use the same Thine account to connect. Any Thine plan works. Free accounts can use their last 7 days, and [Thine Intelligence](https://www.thine.com/mcp) adds full history, speaker names and to-dos.
 2. On the web, [add Thine to Claude](https://claude.ai/plugins/id/plugin_01HSb3JR8VT2B6KEayomqFJA) or [connect Thine in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0ead85a15481919122778e6bbbdff7). For a custom connection, add `https://mcp.thine.com/mcp` as a remote Streamable HTTP server named `thine` in your agent. Sign in to Thine and approve read access. [See setup for your agent](https://www.thine.com/mcp).
 3. Install all four skills or pick one, following the steps on [skills.sh](https://skills.sh/foyer-work/thine-skills).
 
@@ -71,7 +71,7 @@ This repository is a single Cursor plugin. It includes the remote server configu
 
 The server reads data from the account you authorize. It cannot record audio, edit notes or send messages. Your agent may receive other people's words. Connect only to agents you trust, and review excerpts before sharing them. Never put tokens, transcripts or private meeting notes in this repository or an issue.
 
-If your agent cannot find a meeting, confirm that you connected the same account you used to record it. Try the date and a short search term. For access issues, check your plan and reconnect through your agent's settings.
+If your agent cannot find a meeting, confirm that you connected the same account you used to record it. Try the date and a short search term. On the free plan, only your last 7 days are available. If sign-in fails, reconnect through your agent's settings.
 
 [Privacy policy](https://www.thine.com/privacy-policy) · [Support](mailto:support@thine.com)
 

@@ -1,8 +1,8 @@
 {
   "name": "thine",
   "displayName": "Thine",
-  "version": "0.1.5",
-  "description": "Record in-person conversations in Thine on iPhone or Mac. Ask Claude to find a decision and quote the transcript. This read-only connection requires an eligible Thine plan.",
+  "version": "0.1.6",
+  "description": "Record in-person conversations in Thine on iPhone or Mac. Ask Claude to find a decision and quote the transcript. Read-only. Free accounts can use their last 7 days, and Thine Intelligence adds full history.",
   "author": {
     "name": "Foyer Tech, Inc.",
     "email": "support@thine.com"
