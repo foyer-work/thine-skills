@@ -2,7 +2,7 @@
 
 Record an in-person meeting with [Thine](https://www.thine.com/) on iPhone. Later, ask Claude to find a decision and quote the original words. Check the speaker and date against the transcript.
 
-This plugin includes four skills, two commands and the read-only Thine MCP server. Sign in to Thine when prompted and approve read access. You need an account with [MCP access](https://www.thine.com/mcp).
+This plugin includes four skills, two commands and the read-only Thine MCP server. Sign in to Thine when prompted and approve read access. Any Thine plan works for your last 7 days. [Thine Intelligence](https://www.thine.com/mcp) adds full history, speaker names and to-dos.
 
 - `/thine:thine-spec` drafts requirements and separates decisions from suggestions.
 - `/thine:thine-check` reviews an implementation against what people agreed.
